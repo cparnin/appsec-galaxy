@@ -46,7 +46,7 @@ jobs:
           version: v0.72.0  # pinned; bump deliberately (v0.69.4 was a malicious release, never auto-latest)
 
       - name: Setup Gitleaks
-        uses: gacts/gitleaks@4fd785dcdaf557fda64e05b0ae033b8f7d82fb81  # v1.3.3
+        uses: gacts/gitleaks@cefb14c48dd747562cb3de7727c1fdb4001839ec  # v1.4.0
         with:
           version: 8.30.1  # pinned; matches action.yml (supply-chain hygiene)
           run: false  # Just install, don't run yet
@@ -79,7 +79,7 @@ jobs:
 
       - name: Upload SARIF to Code Scanning
         if: always() && steps.sarif.outputs.found == 'true'
-        uses: github/codeql-action/upload-sarif@9b3254085494b55a0f7c4c2b3d2d52cc712ce370  # v4
+        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934  # v4
         with:
           sarif_file: appsec-galaxy.sarif
           category: appsec-galaxy
