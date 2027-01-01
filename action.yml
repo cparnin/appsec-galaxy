@@ -97,7 +97,7 @@ runs:
         version: v0.72.0  # pinned; bump deliberately (v0.69.4 was a malicious release, never auto-latest)
 
     - name: Setup Gitleaks
-      uses: gacts/gitleaks@cefb14c48dd747562cb3de7727c1fdb4001839ec  # v1.4.0
+      uses: gacts/gitleaks@1a456184353648d3c8ccab6453fee4355b53759b  # v1.5.0
       with:
         version: 8.30.1  # pinned; matches self-scan.yml (supply-chain hygiene)
         run: false  # Just install, don't run yet
@@ -112,7 +112,7 @@ runs:
         syft-version: v1.46.0
 
     - name: Setup Node.js for dependency fixes
-      uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1  # v7.1.0
+      uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce  # v7.2.0
       with:
         node-version: '22'  # 18 is EOL; current ESLint requires >=20
 
@@ -143,7 +143,7 @@ runs:
       uses: dtolnay/rust-toolchain@29eef336d9b2848a0b548edc03f92a220660cdb8  # stable
       
     - name: Setup PHP for dependency fixes
-      uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962  # v2.40.0
+      uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a  # v2.41.0
       with:
         php-version: '8.2'
         tools: composer
